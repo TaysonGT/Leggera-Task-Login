@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        body {
+            padding: 20px;
+        }
+        .container {
+            width: 800px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+        }
+        .nav {
+            margin-bottom: 20px;
+        }
+        .nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #333;
+        }
+        .nav a:hover {
+            color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="nav">
+            <a href="/">Home</a>
+            <a href="/login">Login</a>
+        </div>
+        
+        <h1>Hello World</h1>
+        
+        <% if (user) { %>
+            <p>Hello, <%= user.name %>! You are logged in.</p>
+            <a href="/logout">Logout</a>
+        <% } else { %>
+            <p>You're not logged in, please <a href="/login">login</a></p>
+        <% } %>
+    </div>
+</body>
+</html>
